@@ -9,12 +9,12 @@ undefined
 console.log ("meu nome é");
 VM1122:1 meu nome é
 undefined
-const nome = "samuel";
+const nome = "Emanuel";
 undefined
 const idade = 19;
 undefined
 nome
-'samuel'
+'Emanuel'
 idade
 19
 let pontos = 10;
